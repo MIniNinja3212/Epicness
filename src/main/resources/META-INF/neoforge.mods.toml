@@ -1,0 +1,26 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "advmultiplier"
+version = "1.2.0"
+displayName = "Advancement Multiplier"
+description = '''
+Per-player multiplier: x1 at start, x2 after 1 advancement, then doubles every 10 advancements (max x256). Multiplies block drops, mob drops, mob XP, fishing and sheep string.
+Fishing cycles through every possible catch. Instant eating enchants hotbar slot 1 at your multiplier level (levels stack). Multishot is removed. Dropped items despawn after 10 seconds.
+'''
+
+[[dependencies.advmultiplier]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.advmultiplier]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
